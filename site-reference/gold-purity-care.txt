@@ -1,0 +1,83 @@
+SOURCE: https://cjdiamonds.co.in/gold-purity-care
+FETCHED: 2026-08-31
+---
+Title: CJ Enterprise
+URL: https://cjdiamonds.co.in/gold-purity-care
+Source element: <body> (interactive tool page — text collected via get_page_text + read_page + screenshots)
+---
+CJ ENTERPRISE
+What We Offer
+Diamond Education
+Size Guide
+Forever Collection
+How to Select
+Jewel Care
+
+GOLD PURITY & KARAT GUIDE
+
+Understand karats (K/KT), calculate purity, and convert gold weight between different karats.
+
+What Does Karat Mean?
+
+Gold is often alloyed with other metals to improve durability. Karat (K or KT) indicates how many parts out of 24 are pure gold.
+24K — Pure gold (≈99.9%)
+22K — 22 parts gold, 2 parts other metals (≈91.6%)
+18K — 18 parts gold, 6 parts other metals (75% purity)
+14K — 14 parts gold, 10 parts other metals (≈58.3%)
+
+Converting One Karat to Another
+
+When melting or converting between karats use the weight conversion formula:
+
+Weight in Desired Karat = Weight in Current Karat × (Current Karat / Desired Karat)
+
+Example 1: Convert 10 grams of 22K gold into 18K gold: 10 × (22 / 18) = 12.22 grams of 18K gold
+Example 2: Convert 15 grams of 18K gold into 24K gold: 15 × (18 / 24) = 11.25 grams of 24K gold
+
+Use these formulas to estimate purity and conversions. For commercial or certified work, consult a professional assayer.
+
+## Interactive behavior — Gold Purity & Price Calculator
+
+This is a live JS calculator, not static content. Reimplement it as working client-side JavaScript.
+
+Inputs:
+- "Weight (grams)" — number input, default value 10
+- "Karat (K)" — select dropdown, options: 8K, 10K, 12K, 14K, 18K, 22K, 24K (default selected: 18K)
+- "Gold Price (per gram)" — number input, default value 65
+
+Buttons: "Calculate" (primary, runs the computation) and "Reset" (clears back to blank/defaults).
+
+Outputs (all show "0.00%" / "0.00g" / "0.00" until Calculate is pressed):
+- "Purity" — percentage, computed as (karat / 24) × 100
+- "Pure Gold Content" — grams, computed as weight × (karat / 24)
+- "Total Price" — computed as Pure Gold Content × Gold Price per gram
+
+Verified sample (entered Weight=10, Karat=18K, Price=65, clicked Calculate):
+- Purity = 75.00%  (18/24 = 0.75 exactly)
+- Pure Gold Content = 7.50g  (10 × 0.75)
+- Total Price = 487.50  (7.50 × 65)
+
+This confirms the exact formula:
+  purityPct = (karat / 24) * 100
+  pureGoldGrams = weight * (karat / 24)
+  totalPrice = pureGoldGrams * pricePerGram
+
+Quick Reference block (static, shown below the calculator):
+Pure Gold (24K): 99.9% purity
+22K: 91.6% purity
+18K: 75% purity (Most common)
+14K: 58.3% purity
+
+WHY CHOOSE US
+Why Choose Us
+BLOGS
+Birthstones
+Mining
+Diamond History
+Famous Diamonds
+CONTACT US
+Email
+Phone
+FOLLOW US
+Instagram
+Facebook

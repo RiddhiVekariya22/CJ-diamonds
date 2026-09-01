@@ -1,0 +1,38 @@
+SOURCE: https://cjdiamonds.co.in/jewellery
+FETCHED: 2026-08-31
+---
+Title: CJ Enterprise
+URL: https://cjdiamonds.co.in/jewellery
+Source element: <body> (this is the single page behind the "Forever Collection" nav dropdown; its 5 sub-links are anchors on this one page: #rings, #bracelets, #necklaces, #earrings, #pendants)
+---
+CJ ENTERPRISE
+What We Offer
+Diamond Education
+Size Guide
+Forever Collection
+How to Select
+Jewel Care
+
+OUR EXCLUSIVE COLLECTION
+
+Structure (confirmed via screenshot): a single long page with one section per category, each with a heading and a responsive grid of product photography (fine jewelry: rings, necklaces, earrings, bracelets, pendants). No descriptive body copy per item — it's a pure image gallery, category by category, in this order:
+
+Rings — grid of engagement/wedding ring photos (halo, marquise, solitaire, eternity band styles observed)
+Necklaces
+Earrings
+Bracelets
+Pendants
+
+WHY CHOOSE US
+Why Choose Us
+BLOGS
+Birthstones
+Mining
+Diamond History
+Famous Diamonds
+CONTACT US
+Email
+Phone
+FOLLOW US
+Instagram
+Facebook

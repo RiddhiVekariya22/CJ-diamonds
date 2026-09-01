@@ -1,0 +1,43 @@
+SOURCE: https://cjdiamonds.co.in/diamond-ratio
+FETCHED: 2026-08-31
+---
+Title: CJ Enterprise
+URL: https://cjdiamonds.co.in/diamond-ratio
+Source element: <body> (page is a visual length-to-width ratio chart; text below extracted from get_page_text plus ratio values read from on-screen diagrams via screenshots)
+---
+CJ ENTERPRISE
+What We Offer
+Diamond Education
+Size Guide
+Forever Collection
+How to Select
+Jewel Care
+DIAMOND RATIO GUIDE
+
+Explore the dimensions and carat weights for different diamond shapes. Use this guide to understand the relationship between diameter and carat weight for various cuts.
+
+The page shows a card per shape, each with several small diamond-outline diagrams labeled with a "ratio" (length-to-width ratio) value. Approximate ratio values observed per shape (read from the live chart, left to right):
+
+Heart — 1.10, 1.20 ratio (plus additional smaller ratios above the fold not fully captured)
+Pear — ~1.45, 1.50, 1.65, 1.70 ratio
+Emerald — 1.20, 1.30, 1.40 ratio (plus more)
+Princess — 1.00, 1.05, 1.07 ratio (plus more)
+Marquise — 1.70, 1.80, 1.90, 2.00, 2.10 ratio
+Cushion — 1.00, 1.10, 1.15, 1.20, 1.30 ratio
+Asscher (final card, step-cut with cropped corners) — 1.00, 1.05, 1.10 ratio
+
+NOTE: This page is a purely visual ratio-diagram chart (SVG diamond outlines with a ratio number under each). Exact geometry of every shape/ratio pairing was not fully enumerated via scrolling screenshots — recreate the concept (a card per shape with a short row of outline icons and ratio labels) using our own Sapphire & Brilliance visual language rather than pixel-cloning the original SVGs.
+
+WHY CHOOSE US
+Why Choose Us
+BLOGS
+Birthstones
+Mining
+Diamond History
+Famous Diamonds
+CONTACT US
+Email
+Phone
+FOLLOW US
+Instagram
+Facebook
