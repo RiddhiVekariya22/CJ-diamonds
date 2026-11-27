@@ -1,0 +1,75 @@
+/* ===== Global background (darker) ===== */
+body{background:#D9DFE8!important}
+section.bg-surface{background:#D9DFE8!important}
+section.bg-platinum-mist{background:#E0E6EF!important}
+section.bg-diamond-white{background:#E6EBF3!important}
+section.bg-surface-container-low{background:#CFD7E3!important}
+footer.bg-platinum-mist{background:#C9D2DF!important}
+header.fixed{background:rgba(214,221,232,.88)!important}
+.bg-gradient-to-b.from-diamond-white{display:none}
+
+/* ===== Buttons: glow + lift + shine ===== */
+main button,footer button,header .shrink-0 button,
+main a[class*="bg-"][class*="px-"],main a[class*="border"][class*="px-"][class*="py-"]{
+  position:relative;overflow:hidden;cursor:pointer;
+  transition:box-shadow .35s ease,translate .35s ease,filter .35s ease,background-color .35s ease!important}
+main button::after,footer button::after,header .shrink-0 button::after,
+main a[class*="bg-"][class*="px-"]::after{
+  content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;pointer-events:none;
+  background:linear-gradient(110deg,transparent,rgba(255,255,255,.55),transparent);
+  transform:skewX(-20deg);transition:left .7s ease}
+main button:hover::after,footer button:hover::after,header .shrink-0 button:hover::after,
+main a[class*="bg-"][class*="px-"]:hover::after{left:140%}
+main button:hover,footer button:hover,header .shrink-0 button:hover,
+main a[class*="bg-"][class*="px-"]:hover,main a[class*="border"][class*="px-"][class*="py-"]:hover{
+  translate:0 -3px;filter:brightness(1.12);
+  box-shadow:0 0 10px rgba(10,88,202,.95),0 0 28px rgba(10,88,202,.75),0 0 60px rgba(76,134,255,.55)!important}
+main button:active,header .shrink-0 button:active{translate:0 0;filter:brightness(.95)}
+
+/* ===== Cards: shadow + lift ===== */
+main div[class*="rounded-lg"]:not(.overflow-x-auto),main div[class*="rounded-xl"]{
+  box-shadow:0 8px 22px rgba(5,28,61,.12);
+  transition:box-shadow .4s ease,translate .4s ease,border-color .4s ease}
+main div[class*="rounded-lg"]:not(.overflow-x-auto):hover,main div[class*="rounded-xl"]:hover{
+  translate:0 -8px;
+  box-shadow:0 28px 55px rgba(5,28,61,.28),0 0 0 1px rgba(10,88,202,.25)}
+
+/* ===== Nav hover: darker ===== */
+header nav>a,header nav button{transition:color .25s ease,background-color .25s ease,box-shadow .25s ease!important;border-radius:4px}
+header nav>a:hover,header nav button:hover,header nav .group:hover>button{
+  color:#000814!important;background:rgba(5,28,61,.14);box-shadow:0 0 0 7px rgba(5,28,61,.14)}
+header nav .group div a{border-radius:4px;transition:color .25s ease,background-color .25s ease,padding-left .25s ease!important}
+header nav .group div a:hover{color:#000814!important;background:rgba(5,28,61,.14);padding-left:8px}
+
+/* ===== Image zoom ===== */
+.zoom-wrap{overflow:hidden;border-radius:.25rem;display:block}
+.zoom-wrap>img{transition:transform .7s cubic-bezier(.2,.7,.2,1)!important}
+.zoom-wrap:hover>img{transform:scale(1.18)!important}
+
+/* ===== Tables ===== */
+main table{border-collapse:collapse;width:100%;border:2px solid #051C3D}
+main table th,main table td{border:1px solid #8FA3C0}
+main table tbody tr{transition:background-color .25s ease,box-shadow .25s ease}
+main table tbody tr:hover{background:#BDD2F3!important;box-shadow:inset 4px 0 0 #0A58CA}
+main table tbody tr:hover td{color:#051C3D}
+
+/* ===== Size guide title background ===== */
+.size-guide main h2{
+  background:linear-gradient(90deg,#051C3D,#0A58CA);color:#fff!important;
+  padding:.85rem 1.25rem;border-radius:.25rem;border-bottom:0!important}
+.size-guide main .overflow-hidden>h2{border-radius:0}
+
+/* ===== Why Choose Us module ===== */
+.wcu-module{background:linear-gradient(135deg,#051C3D,#0A3A82);color:#fff;border-radius:1rem;padding:4rem;
+  box-shadow:0 30px 70px rgba(5,28,61,.4)}
+.wcu-module .wcu-item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:.75rem;padding:2rem}
+
+/* ===== Splash ===== */
+#splash{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;
+  background:radial-gradient(circle,#F4F7FB 0,#CFD7E3 100%);transition:opacity .6s ease,visibility .6s}
+#splash.hide{opacity:0;visibility:hidden}
+#splash img{width:160px;height:auto;animation:splash-spin 1.8s linear infinite;
+  filter:drop-shadow(0 12px 28px rgba(5,28,61,.35))}
+@keyframes splash-spin{from{transform:perspective(600px) rotateY(0)}to{transform:perspective(600px) rotateY(360deg)}}
+@media (prefers-reduced-motion:reduce){#splash img{animation:none}}
+@media (max-width:768px){.wcu-module{padding:2rem}}
