@@ -55,7 +55,7 @@ main table tbody tr:hover td{color:#051C3D}
 
 /* ===== Size guide title background ===== */
 .size-guide main h2{
-  background:linear-gradient(90deg,#051C3D,#0A58CA);color:#fff!important;
+  background:#051C3D;color:#fff!important;
   padding:.85rem 1.25rem;border-radius:.25rem;border-bottom:0!important}
 .size-guide main .overflow-hidden>h2{border-radius:0}
 
